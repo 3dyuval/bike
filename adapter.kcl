@@ -1,0 +1,18 @@
+@settings(defaultLengthUnit = mm)
+
+import "downtubetube.kcl" as downtube
+
+adapterHeight    = 20    // height of adapter body away from tube surface
+wallThickness    = 3     // minimum wall thickness
+
+// --- TODO: Plane 3: a certain <dim> from plane 1  ---
+// Midpoint plane between tube.plane_start and tube.plane_end
+// TODO: derive from tube geometry
+
+// --- Adapter cross-section (on Plane 3) ---
+// Profile: flat top, concave bottom matching tube.downtube_diameter
+// TODO: sketch on Plane 3
+
+// --- Body ---
+// Sweep cross-section along the tube arc between Plane 1 and Plane 2
+// TODO: sweep profile along tube path

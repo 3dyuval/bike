@@ -1,0 +1,17 @@
+@settings(defaultLengthUnit = mm)
+
+downtube_diameter = 40    // outer diameter of the downtube
+
+tube_path = startSketchOn(XZ)
+// TODO: move to consts
+  |> startProfile(at = [0, 0])            // P0 — plane_start
+  |> bezierCurve(
+       control1 = [-50mm, -30mm],           // shape handle near P0
+       control2 = [0mm, 0mm],           // shape handle near P3
+       end      = [100mm, 0mm],           // P3 — plane_end
+     )
+
+// --- TODO: Edge planes ---
+// plane_start : the plane at P0 (start of spline)
+// plane_end   : the plane at P3 (end of spline)
+// These are referenced by adapter.kcl to locate the adapter body.
